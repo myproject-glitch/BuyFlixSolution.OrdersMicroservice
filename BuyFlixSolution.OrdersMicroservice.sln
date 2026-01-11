@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrdersMicroservice.API", "OrdersMicroservice.API\OrdersMicroservice.API.csproj", "{1595EA67-4D56-4FDF-8225-4CCB2396E54B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessLogicLayer", "BusinessLogicLayer\BusinessLogicLayer.csproj", "{ADADA442-62AF-4F75-801D-3FE5DEB1AD08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccessLayer", "DataAccessLayer\DataAccessLayer.csproj", "{9AC883E8-540A-449D-93B0-DBE46FFC99E8}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{12911A72-2B64-4FAB-A469-34EDE8E1ABD0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1595EA67-4D56-4FDF-8225-4CCB2396E54B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1595EA67-4D56-4FDF-8225-4CCB2396E54B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1595EA67-4D56-4FDF-8225-4CCB2396E54B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1595EA67-4D56-4FDF-8225-4CCB2396E54B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADADA442-62AF-4F75-801D-3FE5DEB1AD08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADADA442-62AF-4F75-801D-3FE5DEB1AD08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADADA442-62AF-4F75-801D-3FE5DEB1AD08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADADA442-62AF-4F75-801D-3FE5DEB1AD08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9AC883E8-540A-449D-93B0-DBE46FFC99E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AC883E8-540A-449D-93B0-DBE46FFC99E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AC883E8-540A-449D-93B0-DBE46FFC99E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AC883E8-540A-449D-93B0-DBE46FFC99E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12911A72-2B64-4FAB-A469-34EDE8E1ABD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12911A72-2B64-4FAB-A469-34EDE8E1ABD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12911A72-2B64-4FAB-A469-34EDE8E1ABD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12911A72-2B64-4FAB-A469-34EDE8E1ABD0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
